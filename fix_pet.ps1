@@ -13,8 +13,8 @@ $c = $c.Replace('Cute & safe pet birthday decoration in Noida for dogs, cats & a
 # Service Schema
 $c = $c.Replace('"name": "Pet Birthday Decoration",', '"name": "Pet Birthday Decoration in Noida",')
 $c = $c.Replace('"description": "Cute and safe pet birthday decoration in Noida for dogs, cats and all pets.",', '"description": "Cute and safe pet birthday decoration in Noida for dogs, cats and all pets. Gotcha day and photo shoot setups. Serving Vijay Nagar, Palasia, Nipania and all Noida areas.",')
-$c = $c.Replace('"provider": {"@type": "LocalBusiness", "name": "Aura Balloon Decoration", "telephone": "+918639658712"},
-  "areaServed": "Noida, India"', '"provider": {"@type": "LocalBusiness", "name": "Aura Balloon Decoration", "telephone": "+918639658712", "address": {"@type": "PostalAddress", "addressLocality": "Noida", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}},
+$c = $c.Replace('"provider": {"@type": "LocalBusiness", "name": "Aura Balloon Decoration", "telephone": "+918588034113"},
+  "areaServed": "Noida, India"', '"provider": {"@type": "LocalBusiness", "name": "Aura Balloon Decoration", "telephone": "+918588034113", "address": {"@type": "PostalAddress", "addressLocality": "Noida", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}},
   "areaServed": ["Noida","Vijay Nagar","Palasia","Nipania","Rajendra Nagar","Rau","Khajrana","Lasudia","Bengali Square","Super Corridor","Scheme No 54","Scheme No 78","Mahalaxmi Nagar","Sudama Nagar","Navlakha","Pipliyahana","Silicon City","Dewas Naka","Bhawarkua","LIG","MIG","Patnipura","Geeta Bhawan","Musakhedi","Annapurna","Kanadia Road","Airport Road","MR10","Ring Road"]')
 
 # Breadcrumb & H1

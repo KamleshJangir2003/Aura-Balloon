@@ -13,8 +13,8 @@ $c = $c.Replace('Beautiful festival decoration in Noida for Diwali, Christmas, N
 # Service Schema
 $c = $c.Replace('"name": "Festival Decoration",', '"name": "Festival Decoration in Noida",')
 $c = $c.Replace('"description": "Beautiful festival decoration in Noida for Diwali, Christmas, New Year and all occasions.",', '"description": "Professional festival decoration in Noida for Diwali, Christmas, New Year, Holi and Navratri. Home and office balloon setups. Serving Vijay Nagar, Palasia, Nipania and all Noida areas.",')
-$c = $c.Replace('"provider": {"@type": "LocalBusiness", "name": "Aura Balloon Decoration", "telephone": "+918639658712"},
-  "areaServed": "Noida, India"', '"provider": {"@type": "LocalBusiness", "name": "Aura Balloon Decoration", "telephone": "+918639658712", "address": {"@type": "PostalAddress", "addressLocality": "Noida", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}},
+$c = $c.Replace('"provider": {"@type": "LocalBusiness", "name": "Aura Balloon Decoration", "telephone": "+918588034113"},
+  "areaServed": "Noida, India"', '"provider": {"@type": "LocalBusiness", "name": "Aura Balloon Decoration", "telephone": "+918588034113", "address": {"@type": "PostalAddress", "addressLocality": "Noida", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}},
   "areaServed": ["Noida","Vijay Nagar","Palasia","Nipania","Rajendra Nagar","Rau","Khajrana","Lasudia","Bengali Square","Super Corridor","Scheme No 54","Scheme No 78","Mahalaxmi Nagar","Sudama Nagar","Navlakha","Pipliyahana","Silicon City","Dewas Naka","Bhawarkua","LIG","MIG","Patnipura","Geeta Bhawan","Musakhedi","Annapurna","Kanadia Road","Airport Road","MR10","Ring Road"]')
 
 # Breadcrumb & H1

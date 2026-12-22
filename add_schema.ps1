@@ -25,7 +25,7 @@ foreach ($p in $pages) {
   $schema += '  "@type": "Service",' + "`n"
   $schema += '  "name": "' + $p.name + '",' + "`n"
   $schema += '  "description": "' + $p.desc + '",' + "`n"
-  $schema += '  "provider": {"@type": "LocalBusiness", "name": "Aura Balloon Decoration", "telephone": "+918639658712"},' + "`n"
+  $schema += '  "provider": {"@type": "LocalBusiness", "name": "Aura Balloon Decoration", "telephone": "+918588034113"},' + "`n"
   $schema += '  "areaServed": "Noida, India"' + "`n"
   $schema += '}' + "`n"
   $schema += '</script>' + "`n"

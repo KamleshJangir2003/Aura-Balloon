@@ -38,7 +38,7 @@ $c = $c.Replace('<h1>&#x2753; Frequently Asked Questions</h1>
   <p>Find answers to common questions about balloon decoration services in Noida - Vijay Nagar, Palasia, Nipania & all areas</p>')
 
 # Update existing FAQ answers to be Noida-focused
-$c = $c.Replace('<p>Yes! We offer same-day decoration services based on availability. For best results, book at least 2-3 days in advance. For urgent bookings, WhatsApp us and we''ll try our best to accommodate you.</p>', '<p>Yes! We offer same-day balloon decoration in Noida based on availability. For best results, book at least 2-3 days in advance. For urgent bookings in Vijay Nagar, Palasia, Nipania or any Noida area, WhatsApp us at +91 86396 58712 and we will try our best to accommodate you.</p>')
+$c = $c.Replace('<p>Yes! We offer same-day decoration services based on availability. For best results, book at least 2-3 days in advance. For urgent bookings, WhatsApp us and we''ll try our best to accommodate you.</p>', '<p>Yes! We offer same-day balloon decoration in Noida based on availability. For best results, book at least 2-3 days in advance. For urgent bookings in Vijay Nagar, Palasia, Nipania or any Noida area, WhatsApp us at +91 85880 34113 and we will try our best to accommodate you.</p>')
 
 $c = $c.Replace('<p>We provide complete end-to-end decoration service – our trained decorators come to your venue with all materials and set everything up for you. You don''t need to lift a finger!</p>', '<p>We provide complete end-to-end balloon decoration service in Noida. Our trained decorators come to your venue in Vijay Nagar, Palasia, Nipania or any Noida area with all materials and set everything up for you. You do not need to lift a finger!</p>')
 
@@ -70,7 +70,7 @@ $newFaqs = @'
     </div>
     <div class="fitem">
       <div class="fq" onclick="tf(this)">How do I book balloon decoration in Noida? <span class="arr">&#x25BC;</span></div>
-      <div class="fa"><p>Booking balloon decoration in Noida is very easy! Simply call us at +91 86396 58712 or send a WhatsApp message. Share your event date, venue area in Noida, theme preference and budget. Our team will confirm the booking and handle everything from setup to cleanup.</p></div>
+      <div class="fa"><p>Booking balloon decoration in Noida is very easy! Simply call us at +91 85880 34113 or send a WhatsApp message. Share your event date, venue area in Noida, theme preference and budget. Our team will confirm the booking and handle everything from setup to cleanup.</p></div>
     </div>
 '@
 
@@ -90,10 +90,10 @@ $seo = @'
     <span style="background:#7c3aed;color:#fff;padding:6px 18px;border-radius:20px;font-size:12px;font-weight:600;letter-spacing:1px">BALLOON DECORATION Noida</span>
     <h2 style="font-family:Playfair Display,serif;font-size:clamp(1.4rem,3vw,2rem);font-weight:700;color:#1a1a2e;margin-top:12px">Still Have Questions? <span style="color:#7c3aed">Contact Us</span></h2>
     <div style="width:50px;height:3px;background:#7c3aed;margin:12px auto 20px"></div>
-    <p style="font-size:.92rem;color:#444;line-height:1.9;max-width:700px;margin:0 auto">Can not find the answer you are looking for? Our team is available 24/7 to answer all your questions about <strong>balloon decoration in Noida</strong>. We serve Vijay Nagar, Palasia, Nipania, Rajendra Nagar, Rau and all Noida areas. Call or WhatsApp us at <strong>+91 86396 58712</strong> for instant assistance.</p>
+    <p style="font-size:.92rem;color:#444;line-height:1.9;max-width:700px;margin:0 auto">Can not find the answer you are looking for? Our team is available 24/7 to answer all your questions about <strong>balloon decoration in Noida</strong>. We serve Vijay Nagar, Palasia, Nipania, Rajendra Nagar, Rau and all Noida areas. Call or WhatsApp us at <strong>+91 85880 34113</strong> for instant assistance.</p>
     <div style="margin-top:24px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
       <a href="contact.html" style="background:#7c3aed;color:#fff;padding:12px 28px;border-radius:22px;text-decoration:none;font-size:14px;font-weight:600">&#x1F4DE; Contact Us</a>
-      <a href="https://wa.me/918639658712" style="background:#25d366;color:#fff;padding:12px 28px;border-radius:22px;text-decoration:none;font-size:14px;font-weight:600">&#x1F4AC; WhatsApp Now</a>
+      <a href="https://wa.me/918588034113" style="background:#25d366;color:#fff;padding:12px 28px;border-radius:22px;text-decoration:none;font-size:14px;font-weight:600">&#x1F4AC; WhatsApp Now</a>
       <a href="gallery.html" style="background:#1a1a2e;color:#fff;padding:12px 28px;border-radius:22px;text-decoration:none;font-size:14px;font-weight:600">&#x1F5BC;&#xFE0F; View Gallery</a>
     </div>
   </div>

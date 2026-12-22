@@ -44,7 +44,7 @@ $newSchema = '<script type="application/ld+json">
   "name": "Aura Balloon Decoration Noida",
   "description": "Best balloon decoration service in Noida for birthdays, anniversaries, weddings, baby showers and all events. 500+ real photos in gallery.",
   "url": "https://auraballoondecor.in/",
-  "telephone": "+918639658712",
+  "telephone": "+918588034113",
   "image": "https://auraballoondecor.in//image/banners/banner1.png",
   "address": {
     "@type": "PostalAddress",

@@ -13,8 +13,8 @@ $c = $c.Replace('Professional showroom decoration in Noida for auto, jewellery &
 # Service Schema
 $c = $c.Replace('"name": "Showroom Decoration",', '"name": "Showroom Decoration in Noida",')
 $c = $c.Replace('"description": "Professional showroom decoration in Noida for auto, jewellery and corporate launches.",', '"description": "Professional showroom decoration in Noida for auto, jewellery, real estate and corporate launches. Brand-aligned balloon setups. Serving Vijay Nagar, Palasia, Nipania and all Noida areas.",')
-$c = $c.Replace('"provider": {"@type": "LocalBusiness", "name": "Aura Balloon Decoration", "telephone": "+918639658712"},
-  "areaServed": "Noida, India"', '"provider": {"@type": "LocalBusiness", "name": "Aura Balloon Decoration", "telephone": "+918639658712", "address": {"@type": "PostalAddress", "addressLocality": "Noida", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}},
+$c = $c.Replace('"provider": {"@type": "LocalBusiness", "name": "Aura Balloon Decoration", "telephone": "+918588034113"},
+  "areaServed": "Noida, India"', '"provider": {"@type": "LocalBusiness", "name": "Aura Balloon Decoration", "telephone": "+918588034113", "address": {"@type": "PostalAddress", "addressLocality": "Noida", "addressRegion": "Madhya Pradesh", "addressCountry": "IN"}},
   "areaServed": ["Noida","Vijay Nagar","Palasia","Nipania","Rajendra Nagar","Rau","Khajrana","Lasudia","Bengali Square","Super Corridor","Scheme No 54","Scheme No 78","Mahalaxmi Nagar","Sudama Nagar","Navlakha","Pipliyahana","Silicon City","Dewas Naka","Bhawarkua","LIG","MIG","Patnipura","Geeta Bhawan","Musakhedi","Annapurna","Kanadia Road","Airport Road","MR10","Ring Road"]')
 
 # Breadcrumb & H1

@@ -17,7 +17,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
           . "📍 *City:* $city\n"
           . "📝 *Message:* $message";
 
-    $url = "https://wa.me/918639658712?text=" . rawurlencode($text);
+    $url = "https://wa.me/918588034113?text=" . rawurlencode($text);
 
     header("Location: " . $url);
     exit;
